@@ -1,0 +1,9 @@
+com\mycompany\wordcountproject\DataCleaning.class
+com\mycompany\wordcountproject\WordSortingDescending.class
+com\mycompany\wordcountproject\CharSortingAscending.class
+com\mycompany\wordcountproject\CharSortingDescending.class
+com\mycompany\wordcountproject\WordCountProject.class
+com\mycompany\wordcountproject\Operations.class
+com\mycompany\wordcountproject\WordSortingAscending.class
+com\mycompany\wordcountproject\UserOperations.class
+com\mycompany\wordcountproject\FileOperations.class
